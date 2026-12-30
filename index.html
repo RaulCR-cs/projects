@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raahul Chatupa's projects</title>
+<meta name="description" content="Short summaries of my quant and data projects, with links to try them and read the code.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23a3324f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#efdfe3;color:#240a13;font:17px/1.6 Inter,system-ui,sans-serif}
+main,footer{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+h1{font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.08;margin:72px 0 24px;max-width:17em}
+h2{font-size:2rem;line-height:1.15;margin:0 0 8px}
+p{margin:0 0 14px;color:#5e2d3a;max-width:60ch}
+article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:start;padding:56px 0;border-top:1px solid #d4b6be}
+a{color:#240a13;text-underline-offset:3px;text-decoration-color:#a3324f;text-decoration-thickness:2px}
+a:hover{color:#a3324f}
+a:focus-visible{outline:3px solid #a3324f;outline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin-top:20px}
+.go{background:#a3324f;color:#f6ecee;padding:8px 16px;border-radius:6px;text-decoration:none;font-weight:600}
+.go:hover{background:#240a13;color:#f6ecee}
+.shot img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;object-position:left top}
+.small{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;padding:56px 0;border-top:1px solid #d4b6be}
+footer{padding-top:24px;padding-bottom:56px;border-top:1px solid #d4b6be}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:760px){article,.small{grid-template-columns:1fr;gap:24px;padding:40px 0}h1{margin-top:40px}}
+</style>
+</head>
+<body>
+<main>
+<h1>I'm Raahul, a student in Sydney. I build things that test an idea against real numbers or a simulation.</h1>
+<article>
+<div><h2>Sydney Trains delays</h2>
+<p>I log the live Sydney Trains feed from Transport for NSW to see which lines run late, and when. It keeps collecting on its own and the charts update with it.</p>
+<p class="links"><a class="go" href="https://sydney-train-delays.streamlit.app">Open the live app</a><a href="https://github.com/RaulCR-cs/train-delays">Code<span class="sr"> for Sydney Trains delays</span> on GitHub</a></p></div>
+<a class="shot" href="https://sydney-train-delays.streamlit.app" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/train-delays/main/assets/delays.png" width="1320" height="1012" alt="Heatmap of average train delay for each Sydney line at each hour of the day" loading="lazy"></a>
+</article>
+<article>
+<div><h2>RBA mood ring</h2>
+<p>Every Reserve Bank rate statement since 1990, scored for tone by a language model on my laptop. The tone follows the rate cycle, but it adds little once you know what the bank did that day.</p>
+<p class="links"><a href="https://github.com/RaulCR-cs/rba-mood-ring">Code<span class="sr"> for RBA mood ring</span> on GitHub</a></p></div>
+<a class="shot" href="https://github.com/RaulCR-cs/rba-mood-ring" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/rba-mood-ring/main/assets/mood_ring.png" width="2040" height="1054" alt="Australia's cash rate since 1990, colored by the tone of the latest RBA statement" loading="lazy"></a>
+</article>
+<article>
+<div><h2>Market maker</h2>
+<p>A simulated trader that quotes a buy and a sell price and tries to earn the gap. I compare how wide to quote and what to do when it's holding too much, over 200 simulated days.</p>
+<p class="links"><a class="go" href="https://raulcr-cs.github.io/market-maker/">Try it in your browser</a><a href="https://github.com/RaulCR-cs/market-maker">Code<span class="sr"> for Market maker</span> on GitHub</a></p></div>
+<a class="shot" href="https://raulcr-cs.github.io/market-maker/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/market-maker/main/assets/learn.png" width="1650" height="570" alt="Three line charts of a trading bot learning how much extra to charge when some traders know more than it does" loading="lazy"></a>
+</article>
+<article>
+<div><h2>Casino lab</h2>
+<p>Casino math checked by simulation: blackjack strategies, bet sizing, roulette doubling and dice, each compared with the theory. The house still wins.</p>
+<p class="links"><a class="go" href="https://raulcr-cs.github.io/casino-lab/">Open the results page</a><a href="https://github.com/RaulCR-cs/casino-lab">Code<span class="sr"> for Casino lab</span> on GitHub</a></p></div>
+<a class="shot" href="https://raulcr-cs.github.io/casino-lab/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/casino-lab/main/assets/blackjack.png" width="1200" height="942" alt="Bar chart of average loss per hand for four blackjack strategies, all below zero" loading="lazy"></a>
+</article>
+<article>
+<div><h2>Drop Desk</h2>
+<p>A 90 second browser game. A limited hoodie is dropping and you set the buy and sell prices, while flippers try to pick you off.</p>
+<p class="links"><a class="go" href="https://raulcr-cs.github.io/drop-desk/">Play the game</a><a href="https://github.com/RaulCR-cs/drop-desk">Code<span class="sr"> for Drop Desk</span> on GitHub</a></p></div>
+<a class="shot" href="https://raulcr-cs.github.io/drop-desk/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/drop-desk/main/og.png" width="1200" height="630" alt="The Drop Desk game screen with a stack of folded hoodies and the buy and sell prices" loading="lazy"></a>
+</article>
+<article>
+<div><h2>Fit Frequency</h2>
+<p>Take a photo of your outfit and get a beat, a compliment about your colors and a release card to post.</p>
+<p class="links"><a class="go" href="https://raulcr-cs.github.io/fit-frequency/">Try it with a photo</a><a href="https://github.com/RaulCR-cs/fit-frequency">Code<span class="sr"> for Fit Frequency</span> on GitHub</a></p></div>
+<a class="shot" href="https://raulcr-cs.github.io/fit-frequency/" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/fit-frequency/main/assets/wall.png" width="1200" height="1314" alt="Bar charts showing that correcting for the wall color keeps the chosen song steadier" loading="lazy"></a>
+</article>
+<article>
+<div><h2>Farm sensors on AWS</h2>
+<p>Fake farm sensors send readings to AWS, where each one is checked and stored, then drawn on a dashboard. Built to stay inside the free tier.</p>
+<p class="links"><a href="https://github.com/RaulCR-cs/agritech-aws">Code<span class="sr"> for Farm sensors on AWS</span> on GitHub</a></p></div>
+<a class="shot" href="https://github.com/RaulCR-cs/agritech-aws" tabindex="-1" aria-hidden="true"><img src="https://raw.githubusercontent.com/RaulCR-cs/agritech-aws/main/assets/dashboard.png" width="1100" height="760" alt="Dashboard with lines for humidity, soil moisture and temperature from one fake sensor" loading="lazy"></a>
+</article>
+<section class="small">
+<div><h2>Pinterest board curator</h2><p>Sorts my own Pinterest boards so the same topic does not show up twice in a row.</p><p class="links"><a class="go" href="https://raulcr-cs.github.io/pinterest-board-curator/">Read about it</a><a href="https://github.com/RaulCR-cs/pinterest-board-curator">Code<span class="sr"> for Pinterest board curator</span> on GitHub</a></p></div>
+<div><h2>Advent of Code</h2><p>My solutions to the 2026 puzzles for December 1 to 12.</p><p class="links"><a href="https://github.com/RaulCR-cs/advent-of-code">Code<span class="sr"> for Advent of Code</span> on GitHub</a></p></div>
+</section>
+</main>
+<footer><p><a href="https://github.com/RaulCR-cs">Everything is on my GitHub</a></p></footer>
+</body>
+</html>
